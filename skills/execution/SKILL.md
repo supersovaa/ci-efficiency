@@ -9,6 +9,15 @@ For a test-suite change, check whether CI collects the affected tests. Apply the
 
 Treat required verification and a simple execution structure as joint requirements. Use settled test evidence and existing verification commands as inputs.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 設計 | CI の実行範囲と環境を設計する |
+| 運用・保守 | CI の実行設定を変更する |
+| テスト・検証 | テストスイートに検証を追加・拡張する |
+| レビュー | CI 構成をレビューする |
+
 ## Establish execution premises first
 
 At the start of CI design, changes, or review, read the repository's CI environment premises file before choosing jobs or setup steps.

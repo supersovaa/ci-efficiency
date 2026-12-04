@@ -9,3 +9,9 @@ Apply the structural review below to costly or unusually broad execution. Distin
 
 Leave crate or package boundaries, dependency design, and implementation to the relevant structure-design workflow, such as `responsibility-driven-crates` for Rust.
 Required test evidence belongs to `requirement-driven-testing`; CI execution configuration belongs to `ci-execution-efficiency`.
+
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| レビュー | テストの実行範囲や費用をレビューする |
